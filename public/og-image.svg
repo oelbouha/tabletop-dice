@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#FAF8F4" />
+  <rect x="36" y="36" width="1128" height="558" rx="24" fill="#FFFFFF" stroke="#E6E1D6" stroke-width="2" />
+
+  <!-- Subtle decorative polyhedra row on the right -->
+  <g transform="translate(760, 155)">
+    <!-- d20 primary -->
+    <polygon points="150,18 265,84 265,216 150,282 35,216 35,84" fill="#1B4D3E" />
+    <polygon points="150,62 222,190 78,190" fill="none" stroke="#FAF8F4" stroke-width="4" stroke-linejoin="round" />
+    <line x1="150" y1="18" x2="150" y2="62" stroke="#FAF8F4" stroke-width="3.5" />
+    <line x1="35" y1="84" x2="150" y2="62" stroke="#FAF8F4" stroke-width="3" />
+    <line x1="265" y1="84" x2="150" y2="62" stroke="#FAF8F4" stroke-width="3" />
+    <line x1="35" y1="216" x2="78" y2="190" stroke="#FAF8F4" stroke-width="3" />
+    <line x1="265" y1="216" x2="222" y2="190" stroke="#FAF8F4" stroke-width="3" />
+    <line x1="150" y1="282" x2="78" y2="190" stroke="#FAF8F4" stroke-width="3" />
+    <line x1="150" y1="282" x2="222" y2="190" stroke="#FAF8F4" stroke-width="3" />
+    <line x1="35" y1="84" x2="78" y2="190" stroke="#FAF8F4" stroke-width="2.5" stroke-opacity="0.6" />
+    <line x1="265" y1="84" x2="222" y2="190" stroke="#FAF8F4" stroke-width="2.5" stroke-opacity="0.6" />
+    <text x="150" y="168" text-anchor="middle" fill="#FAF8F4" font-family="ui-sans-serif, system-ui, sans-serif" font-size="48" font-weight="800">20</text>
+  </g>
+
+  <!-- Secondary d6 and d12 outlines -->
+  <g transform="translate(650, 390)">
+    <rect x="0" y="0" width="84" height="84" rx="16" fill="#F2EFE9" stroke="#D5CFC2" stroke-width="2.5" />
+    <text x="42" y="53" text-anchor="middle" fill="#1C1B18" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="700">d6</text>
+  </g>
+  <g transform="translate(1010, 390)">
+    <polygon points="45,4 84,32 69,78 21,78 6,32" fill="#F2EFE9" stroke="#D5CFC2" stroke-width="2.5" stroke-linejoin="round" />
+    <text x="45" y="54" text-anchor="middle" fill="#1C1B18" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24" font-weight="700">d12</text>
+  </g>
+
+  <!-- Brand & Copy -->
+  <text x="104" y="160" fill="#1B4D3E" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="1.5">TABLETOP DICE</text>
+  <text x="104" y="246" fill="#1C1B18" font-family="ui-serif, Georgia, serif" font-size="68" font-weight="700">Fair Online Dice</text>
+  <text x="104" y="324" fill="#1C1B18" font-family="ui-serif, Georgia, serif" font-size="68" font-weight="700">for D&amp;D &amp; RPGs</text>
+  <text x="104" y="396" fill="#57534E" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26">d4 to d100 · Advantage &amp; Disadvantage · Dice Notation</text>
+  <text x="104" y="492" fill="#57534E" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22">crypto.getRandomValues · 4d6kh3 · 1d20+5 · d100</text>
+</svg>

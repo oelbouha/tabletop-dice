@@ -1,0 +1,17 @@
+{
+  "name": "Tabletop Dice",
+  "short_name": "Tabletop Dice",
+  "description": "Free online dice roller for D&D and tabletop RPGs with fair cryptographic randomness, dice notation, advantage/disadvantage, and roll history.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#1B4D3E",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

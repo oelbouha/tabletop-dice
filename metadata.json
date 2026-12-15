@@ -1,0 +1,6 @@
+{
+  "name": "Tabletop Dice",
+  "description": "Free online dice roller for D&D and tabletop RPGs with cryptographically fair rolls, dice notation, advantage/disadvantage, and session history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
