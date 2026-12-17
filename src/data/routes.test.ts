@@ -36,6 +36,6 @@ test('all 7 SEO routes meet strict title (<60 chars) and metaDescription (140-16
     assert.ok(route.howToSteps.length >= 3, `Expected >= 3 howToSteps on ${route.path}`);
     assert.ok(route.probabilityTable.rows.length >= 3, `Expected >= 3 probability rows on ${route.path}`);
     assert.ok(route.whenToUse.length >= 3, `Expected >= 3 use cases on ${route.path}`);
-    assert.ok(route.faq.length >= 3 && route.faq.length <= 4, `Expected 3-4 FAQs on ${route.path}`);
+    assert.ok(route.faq.length >= 3 && route.faq.length <= 6, `Expected 3-6 FAQs on ${route.path}`);
   }
 });

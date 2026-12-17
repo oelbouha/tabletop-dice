@@ -58,6 +58,7 @@ export const ROUTES: RouteConfig[] = [
       'Click any polyhedral die in the tray (d4 through d100) or use the +/- steppers to build a custom pool.',
       'Adjust the modifier from -20 to +20, or switch a single d20 between Normal, Advantage, and Disadvantage.',
       'Type expressions like 4d6kh3 or 1d8+2d6+2 directly into the notation bar, then press Roll, Space, or Enter.',
+        'Read the per-die breakdown to see which dice counted, copy the result for your game chat, or use Copy link to share the same pool with your table before you roll again.',
     ],
     probabilityTable: {
       heading: 'Standard Polyhedral Dice Reference',
@@ -106,6 +107,21 @@ export const ROUTES: RouteConfig[] = [
         question: 'Can I share a pre-filled roll with my table?',
         answer:
           'Yes. Click Copy link to copy a URL with the ?roll= query parameter so players open the exact same dice pool or notation ready to roll.',
+      },
+      {
+        question: 'How do Advantage and Disadvantage work here?',
+        answer:
+          'With a single d20 in the pool, choose Advantage to roll two d20s and keep the higher result, or Disadvantage to keep the lower one. Both dice stay visible in the result breakdown, so your table can see exactly which die counted and which was dropped.',
+      },
+      {
+        question: 'What dice notation can I type?',
+        answer:
+          'Use expressions such as 2d6+3 for a modifier, 4d6kh3 to keep the three highest dice for ability scores, 2d20kl1 to keep the lowest, or mixed pools like 1d8+2d6+2. The notation bar and the dice tray stay in sync, so you can start with either one.',
+      },
+      {
+        question: 'Do I need an account, and is it free?',
+        answer:
+          'No account or sign-up is needed, and the roller is free and ad-free. Open the page, build your pool, and roll: everything runs in your browser, and your history is kept only on your own device.',
       },
     ],
   },
